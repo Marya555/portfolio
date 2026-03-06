@@ -1,70 +1,78 @@
 .site-footer {
-    background-color: #181825;
-    color: #a6adc8;
-    padding: 60px 10% 20px 10%;
-    /* Padding equilibrado */
-    border-top: 1px solid #313244;
-    font-family: 'Courier New', Courier, monospace;
+  background: #0a0514;
+  padding: 60px 10% 30px;
+  border-top: 1px solid rgba(255, 157, 226, 0.1);
+  font-family: 'Georgia', serif;
 }
 
 .footer-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    flex-wrap: wrap;
-    gap: 40px;
-    margin-bottom: 40px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 50px;
 }
 
-.footer-brand h3 {
-    color: #89b4fa;
-    margin-bottom: 10px;
-    font-size: 1.5rem;
+.footer-logo {
+  font-size: 1.5rem;
+  font-style: italic;
+  background: linear-gradient(90deg, #ff9de2, #c084fc, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 12px;
+}
+
+.footer-quote {
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.25);
+  font-size: 0.85rem;
+  margin: 0;
 }
 
 .footer-links {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 .footer-links h4 {
-    color: #cba6f7;
-    font-size: 1rem;
-    margin-bottom: 5px;
+  color: rgba(255, 157, 226, 0.5);
+  font-size: 0.8rem;
+  font-style: italic;
+  letter-spacing: 1px;
+  margin: 0 0 5px;
 }
 
 .footer-links a {
-    color: #a6adc8;
-    text-decoration: none;
-    font-size: 0.9rem;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    /* Espaço entre ícone e texto */
-    transition: color 0.3s;
+  color: rgba(255, 255, 255, 0.4);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-style: italic;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s;
 }
 
 .footer-links a:hover {
-    color: #89b4fa;
+  color: #ff9de2;
 }
 
-/* Barra de Status integrada ao final (sem ser fixa) */
-.footer-status-bar {
-    background-color: #3174f1;
-    color: white;
-    padding: 8px 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-size: 0.75rem;
-    margin: 0 -11.2%;
-    /* Estica para as bordas compensando o padding do pai */
-    margin-top: 20px;
+.footer-bottom {
+  text-align: center;
 }
 
-.status-left,
-.status-right {
-    display: flex;
-    gap: 15px;
+.footer-divider {
+  color: rgba(255, 157, 226, 0.2);
+  letter-spacing: 8px;
+  margin-bottom: 15px;
+}
+
+.footer-bottom p {
+  color: rgba(255, 255, 255, 0.15);
+  font-size: 0.78rem;
+  font-style: italic;
+  letter-spacing: 1px;
+  margin: 0;
 }

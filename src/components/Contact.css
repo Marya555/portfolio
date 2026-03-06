@@ -1,69 +1,133 @@
-/* Contato */
 .contact-section {
-    padding: 80px 10%;
-    background-color: #1e1e2e;
-    /* border-top: 1px solid #313244; */
+  padding: 100px 10%;
+  background: #0f0515;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(236, 72, 153, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse at 0% 100%, rgba(192, 132, 252, 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at 100% 50%, rgba(251, 113, 133, 0.08) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.contact-chapter {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  color: rgba(236, 72, 153, 0.6);
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.contact-title {
+  font-family: 'Georgia', serif;
+  font-size: 3.5rem;
+  font-weight: normal;
+  color: #fdf4ff;
+  margin: 0 0 15px;
+}
+
+.contact-highlight {
+  color: #f472b6;
+  font-style: italic;
+}
+
+.contact-subtitle {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  color: rgba(253, 244, 255, 0.35);
+  font-size: 1rem;
+  margin: 0;
 }
 
 .contact-container {
-    max-width: 600px;
-    margin: 0 auto;
-    background: #181825;
-    padding: 30px;
-    border-radius: 8px;
-    border: 1px solid #313244;
+  max-width: 580px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
 }
 
 .contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(244, 114, 182, 0.2);
+  border-radius: 8px;
+  padding: 45px;
 }
 
 .input-group {
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    font-family: 'Courier New', monospace;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
 .input-group label {
-    color: #cba6f7;
-    font-size: 0.9rem;
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  color: rgba(253, 244, 255, 0.5);
+  font-size: 0.85rem;
+  letter-spacing: 1px;
 }
 
 .input-group input,
 .input-group textarea {
-    background: #1e1e2e;
-    border: 1px solid #313244;
-    padding: 12px;
-    color: white;
-    border-radius: 4px;
-    outline: none;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 14px 18px;
+  color: #fdf4ff;
+  border-radius: 4px;
+  outline: none;
+  font-family: 'Georgia', serif;
+  font-size: 0.95rem;
+  transition: border-color 0.3s;
+  resize: none;
 }
 
-.input-group input:focus {
-    border-color: #89b4fa;
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+  color: rgba(253, 244, 255, 0.2);
+  font-style: italic;
 }
 
-/* Rodapé Estilo VS Code */
-.footer-status-bar {
-    background-color: #3174f1;
-    /* Azul clássico de barra de status */
-    color: white;
-    padding: 5px 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    font-family: sans-serif;
-    font-size: 0.8rem;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: rgba(244, 114, 182, 0.5);
+  background: rgba(244, 114, 182, 0.04);
 }
 
-.status-left,
-.status-right {
-    display: flex;
-    gap: 15px;
+.contact-btn {
+  background: transparent;
+  border: 1px solid rgba(244, 114, 182, 0.5);
+  color: #f472b6;
+  padding: 16px;
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  font-size: 1rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s;
+  margin-top: 10px;
+}
+
+.contact-btn:hover {
+  background: rgba(244, 114, 182, 0.1);
+  border-color: #f472b6;
+  box-shadow: 0 0 30px rgba(244, 114, 182, 0.2);
+  transform: translateY(-2px);
 }

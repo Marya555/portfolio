@@ -1,96 +1,150 @@
 .gallery-section {
-    padding: 80px 10%;
-    background-color: #1e1e2e;
+  padding: 100px 10%;
+  background: #050d1f;
+  position: relative;
+  overflow: hidden;
 }
 
-.section-title {
-    color: #89b4fa;
-    font-family: 'Courier New', Courier, monospace;
-    font-size: 2rem;
-    margin-bottom: 40px;
+.gallery-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 20%, rgba(99, 102, 241, 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 80%, rgba(168, 85, 247, 0.1) 0%, transparent 55%),
+    radial-gradient(ellipse at 50% 50%, rgba(6, 182, 212, 0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 70px;
+  position: relative;
+  z-index: 1;
+}
+
+.gallery-chapter {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  color: rgba(168, 85, 247, 0.6);
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.gallery-title {
+  font-family: 'Georgia', serif;
+  font-size: 3.5rem;
+  font-weight: normal;
+  color: #e2e8f0;
+  margin: 0 0 15px;
+}
+
+.gallery-highlight {
+  color: #a78bfa;
+  font-style: italic;
+}
+
+.gallery-subtitle {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  color: rgba(226, 232, 240, 0.4);
+  font-size: 1rem;
+  margin: 0;
 }
 
 .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  position: relative;
+  z-index: 1;
 }
 
-/* Card estilo Janela de Código */
-.card {
-    background: #181825;
-    border: 1px solid #313244;
-    border-radius: 8px;
-    overflow: hidden;
-    transition: all 0.3s ease;
+.proj-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  transition: all 0.35s ease;
+  position: relative;
+  overflow: hidden;
 }
 
-.card:hover {
-    border-color: #89b4fa;
-    transform: translateY(-5px);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+.proj-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  opacity: 0.7;
 }
 
-/* Topo do card imitando abas do navegador */
-.card-header {
-    background: #11111b;
-    padding: 10px 15px;
-    display: flex;
-    gap: 8px;
-    border-bottom: 1px solid #313244;
+.card-pink::before { background: linear-gradient(90deg, #ff9de2, #f472b6); }
+.card-purple::before { background: linear-gradient(90deg, #c084fc, #a78bfa); }
+.card-blue::before { background: linear-gradient(90deg, #60a5fa, #38bdf8); }
+.card-green::before { background: linear-gradient(90deg, #34d399, #4ade80); }
+
+.proj-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
 }
 
-.dot {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
+.card-pink:hover { box-shadow: 0 20px 50px rgba(255, 100, 180, 0.15); }
+.card-purple:hover { box-shadow: 0 20px 50px rgba(168, 85, 247, 0.15); }
+.card-blue:hover { box-shadow: 0 20px 50px rgba(96, 165, 250, 0.15); }
+.card-green:hover { box-shadow: 0 20px 50px rgba(52, 211, 153, 0.15); }
+
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
 }
 
-.red {
-    background: #f38ba8;
+.card-emoji {
+  font-size: 2rem;
 }
 
-.yellow {
-    background: #f9e2af;
+.card-tipo {
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  font-size: 0.75rem;
+  color: rgba(226, 232, 240, 0.35);
+  letter-spacing: 1px;
 }
 
-.green {
-    background: #a6e3a1;
+.card-nome {
+  font-family: 'Georgia', serif;
+  font-size: 1.4rem;
+  font-weight: normal;
+  color: #f1f5f9;
+  margin: 0 0 12px;
 }
 
-.card-content {
-    padding: 20px;
-    font-family: 'Courier New', Courier, monospace;
+.card-desc {
+  font-family: 'Georgia', serif;
+  font-size: 0.92rem;
+  color: rgba(226, 232, 240, 0.55);
+  line-height: 1.75;
+  margin: 0 0 20px;
+}
+
+.card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .card-tag {
-    color: #cba6f7;
-    /* Roxo */
-    font-size: 0.8rem;
-}
-
-.card-title {
-    color: #89b4fa;
-    margin: 10px 0;
-    font-size: 1.4rem;
-}
-
-.card-text {
-    color: #a6adc8;
-    font-size: 0.95rem;
-    line-height: 1.5;
-}
-
-.card-tech-stack {
-    margin-top: 15px;
-    display: flex;
-    gap: 10px;
-}
-
-.tech-item {
-    background: #313244;
-    color: #94e2d5;
-    padding: 2px 8px;
-    border-radius: 4px;
-    font-size: 0.75rem;
+  font-size: 0.72rem;
+  font-family: 'Georgia', serif;
+  font-style: italic;
+  padding: 3px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: rgba(226, 232, 240, 0.5);
+  background: rgba(255, 255, 255, 0.04);
 }
